@@ -38,8 +38,12 @@ describe('isHitsterCardUrl', () => {
     expect(isHitsterCardUrl('www.hitstergame.com/de/00250')).toBe(true);
   });
 
-  it.each(['nl', 'fr', 'DE'])('accepts an older deck-less card URL in %s', (lang) => {
+  it.each(['nl', 'DE'])('accepts an older deck-less card URL in %s', (lang) => {
     expect(isHitsterCardUrl(`www.hitstergame.com/${lang}/00250`)).toBe(true);
+  });
+
+  it('rejects a deck-less fr URL until its deck is confirmed', () => {
+    expect(isHitsterCardUrl('www.hitstergame.com/fr/00250')).toBe(false);
   });
 
   it('rejects a deck-less URL in an unsupported language', () => {

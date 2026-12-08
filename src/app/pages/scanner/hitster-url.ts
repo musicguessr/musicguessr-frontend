@@ -1,8 +1,8 @@
 const DECK_SEGMENT = /^[a-zA-Z0-9]+$/;
 const CARD_SEGMENT = /^\d+$/;
 // Older cards encode only "{lang}/{card}"; keep in sync with the backend's
-// legacyDeckByLang.
-const LEGACY_LANGS = new Set(['de', 'nl', 'fr']);
+// legacyDeckByLang (fr is left out until its deck is confirmed).
+const LEGACY_LANGS = new Set(['de', 'nl']);
 
 // Mirrors the backend's parseHitsterURL: parse the URL properly and check
 // the host exactly, rather than matching "hitstergame.com/..." as a bare
