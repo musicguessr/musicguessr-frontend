@@ -4,7 +4,7 @@
 #
 # Stage 1: build the Angular app.
 #
-# NOTE: this stage deliberately uses the standard node:24-alpine image (24 is
+# NOTE: this stage deliberately uses the standard node:26-alpine image (26 is
 # the current Active LTS line), NOT registry.access.redhat.com/hi/nodejs.
 # Verified by hand (podman, both native arm64 and amd64-via-emulation, Node
 # 20/22/24 hi/nodejs tags all tried): `ng version`/`ng build` reliably
@@ -17,7 +17,7 @@
 # the final nginx stage and the Go stages below, which do use Red Hat
 # Hardened Images. Re-test with a newer hi/nodejs tag before switching this
 # back.
-FROM node:24-alpine AS build
+FROM node:26-alpine AS build
 WORKDIR /app
 COPY package.json package-lock.json ./
 RUN npm ci --legacy-peer-deps
