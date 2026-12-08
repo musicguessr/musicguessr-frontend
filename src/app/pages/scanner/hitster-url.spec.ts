@@ -34,6 +34,14 @@ describe('isHitsterCardUrl', () => {
     expect(isHitsterCardUrl('https://www.hitstergame.com/pl/AB1')).toBe(false);
   });
 
+  it('accepts an older deck-less card URL in a supported language', () => {
+    expect(isHitsterCardUrl('www.hitstergame.com/de/00250')).toBe(true);
+  });
+
+  it('rejects a deck-less URL in an unsupported language', () => {
+    expect(isHitsterCardUrl('www.hitstergame.com/pl/00250')).toBe(false);
+  });
+
   it('rejects arbitrary non-URL text', () => {
     expect(isHitsterCardUrl('just some scanned text')).toBe(false);
   });
