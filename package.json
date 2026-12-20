@@ -36,19 +36,19 @@
     "@angular/cli": "^22.3.0",
     "@angular/compiler-cli": "^22.3.2",
     "@eslint/js": "^10.0.1",
-    "@playwright/test": "^1.63.0",
+    "@playwright/test": "^1.66.0",
     "@types/jest": "^30.0.0",
     "angular-eslint": "^22.8.0",
-    "eslint": "^10.0.3",
+    "eslint": "^10.17.0",
     "eslint-config-prettier": "^10.1.8",
     "eslint-plugin-prettier": "^5.5.5",
     "jest": "^30.5.2",
     "jest-environment-jsdom": "^30.3.0",
     "jest-preset-angular": "^17.0.0",
-    "prettier": "^3.8.3",
+    "prettier": "^3.10.3",
     "sharp": "^0.35.4",
     "typescript": "^6.0.3",
-    "typescript-eslint": "^8.58.2"
+    "typescript-eslint": "^8.76.0"
   },
   "overrides": {
     "terser": "^5.51.4",
